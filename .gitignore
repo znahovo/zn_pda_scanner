@@ -1,0 +1,16 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+pubspec.lock
+
+# Android
+android/.gradle/
+android/local.properties
+android/captures/
+*.iml
+.idea/
+.vscode/
+.DS_Store

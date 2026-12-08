@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!--
+        插件只通过系统广播接收扫码结果，不集成任何厂商 SDK：
+        因此这里不需要厂商权限、queries 或 uses-library 声明。
+    -->
+
+</manifest>

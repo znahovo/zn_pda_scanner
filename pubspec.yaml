@@ -1,0 +1,26 @@
+name: zn_pda_scanner
+description: "A pure-broadcast Android PDA barcode scanner plugin for Flutter: listens to 30+ vendors interrupt actions (Hikvision, Invengo, Seuic, Urovo, Sunmi, Honeywell, Newland, iData ...), supports custom action/label and configurable charset decoding."
+version: 2.0.0
+homepage: https://github.com/znahovo/zn_pda_scanner
+repository: https://github.com/znahovo/zn_pda_scanner
+issue_tracker: https://github.com/znahovo/zn_pda_scanner/issues
+
+environment:
+  sdk: ">=3.7.0 <4.0.0"
+  flutter: ">=3.29.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.znahovo.pda_scanner
+        pluginClass: ZnPdaScannerPlugin
